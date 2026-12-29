@@ -1,0 +1,17 @@
+{
+ "name": "wmb_svg",
+ "group": "WM_B",
+ "stage": "S-train",
+ "verdict": "pass",
+ "reason": "converged, better than the reference",
+ "metric": "5-step pixel MSE (32 x 32 grey, [0, 1])",
+ "value": 0.0138,
+ "chance": 0.0194,
+ "first10_loss": 0.02729,
+ "last10_loss": 0.00084,
+ "gpu_h": 0.013,
+ "gpu": "0",
+ "seed": 777,
+ "date": "2026-12-29 13:00",
+ "notes": "SVG-LP (Denton & Fergus 2018): conv encoder / decoder with skips from the last context frame, LSTM predictor, learned LSTM prior and posterior (z 16), beta 1e-4; test: samples from the prior; 1200 train / 128 test videos of 3 bouncing balls; 5000 max steps; seed 777"
+}
